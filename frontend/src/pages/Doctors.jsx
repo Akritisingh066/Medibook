@@ -33,7 +33,7 @@ const [selectedLocation, setSelectedLocation] = useState("");
         const fetchDoctors = async () => {
             try {
                 const response = await axios.get(
-                    "https://medibook-yh09.onrender.com/api/doctors)"
+                    "https://medibook-yh09.onrender.com/api/doctors"
                 );
 
                 setDoctors(response.data.doctors);
