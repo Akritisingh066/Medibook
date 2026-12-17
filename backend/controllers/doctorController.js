@@ -1,7 +1,7 @@
 
 const Doctor = require("../models/Doctor");
 
-// Get all doctors
+
 const getDoctors = async (req, res) => {
     try {
         const { specialization, location, hospital } = req.query;

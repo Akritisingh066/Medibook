@@ -29,7 +29,7 @@ const appointmentSchema = new mongoose.Schema(
     { timestamps: true }
 );
 
-// Prevent two patients from booking the same doctor's slot.
+
 appointmentSchema.index(
     { doctor: 1, date: 1, time: 1 },
     { unique: true }

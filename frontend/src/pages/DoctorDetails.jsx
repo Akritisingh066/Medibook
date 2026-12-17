@@ -17,7 +17,7 @@ function DoctorDetails() {
         const fetchDoctor = async () => {
             try {
                 const response = await axios.get(
-                    `http://localhost:5000/api/doctors/${id}`
+                    `https://medibook-yh09.onrender.com/api/doctors/${id}`
                 );
                 setDoctor(response.data.doctor);
             } catch (error) {
@@ -45,7 +45,7 @@ function DoctorDetails() {
 
         try {
             const response = await axios.post(
-                "http://localhost:5000/api/appointments",
+                "https://medibook-yh09.onrender.com/api/appointments",
                 {
                     doctorId: doctor._id,
                     date: selectedDate,

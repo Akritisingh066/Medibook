@@ -12,7 +12,7 @@ function MyAppointments() {
     const fetchAppointments = async () => {
         try {
             const response = await axios.get(
-                "http://localhost:5000/api/appointments/my",
+                "https://medibook-yh09.onrender.com/api/appointments/my",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -37,7 +37,7 @@ function MyAppointments() {
     const cancelAppointment = async (id) => {
         try {
             await axios.put(
-                `http://localhost:5000/api/appointments/${id}/cancel`,
+                `https://medibook-yh09.onrender.com/api/appointments/${id}/cancel`,
                 {},
                 {
                     headers: {
